@@ -139,6 +139,12 @@
       "https://rhysticnostalgiagaming.com.au/products/official-sleeves-set-17",
       "https://rhysticnostalgiagaming.com.au/products/one-piece-booster-box-op07",
       "https://rhysticnostalgiagaming.com.au/products/one-piece-card-game-playmat-and-storage-box-set",
+      "https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-boa-hancock-ryuda-artwork",
+      "https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-boa-hancock-sunohara-artwork",
+      "https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-monkey-d-luffy-ryuda-artwork",
+      "https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-monkey-d-luffy-sunohara-artwork",
+      "https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-shanks-ryuda-artwork",
+      "https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-shanks-sunohara-artwork",
       "https://rhysticnostalgiagaming.com.au/products/one-piece-tcg-booster-box-op-12",
       "https://rhysticnostalgiagaming.com.au/products/one-piece-tcg-booster-box-op-13",
       "https://rhysticnostalgiagaming.com.au/products/one-piece-tcg-booster-box-op-14",
@@ -1812,6 +1818,8 @@
       "https://www.m-g.com.au/product/yugioh-maze-of-machines-booster-box/",
       "https://www.m-g.com.au/product/yugioh-maze-of-machines-booster-single/",
       "https://www.m-g.com.au/product/yugioh-seto-kaiba-structure-deck/",
+      "https://www.m-g.com.au/product/yugioh-structure-deck-hero-force-all-foil-edition/",
+      "https://www.m-g.com.au/product/yugioh-structure-deck-hero-force/",
       "https://www.m-g.com.au/product/yugioh-yugi-muto-structure-deck/"
     ],
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": [
@@ -1874,21 +1882,21 @@
   },
   "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1795999554.9118495,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1795999567.2819784,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1795999550.9293177,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1795999565.7052007,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1795999569.1013098,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1795999559.9396539,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1795999569.202144,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1795999558.328667,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1795999552.5217261,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1795999581.3921664,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796029320.447434,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1796029332.1244173,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1796029315.5317495,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1796029330.5413365,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796029333.923789,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796029325.4029133,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796029334.0347087,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796029323.7643297,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796029317.1344721,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796029346.2389505,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1795999553.305202,
-    "https://www.m-g.com.au/pre-orders/": 1795999564.6015446,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1795999547.6063874,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1795999549.2025137
+    "https://www.kaika.com.au/series/one-piece/": 1796029318.8391347,
+    "https://www.m-g.com.au/pre-orders/": 1796029329.396113,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796029312.3080792,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796029313.908481
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -1982,9 +1990,9 @@
       "state": "unavailable"
     },
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/products/one-piece-card-game-tba-op-18-booster-box": {
-      "available": false,
+      "available": true,
       "is_preorder": true,
-      "state": "unavailable"
+      "state": "preorder_open"
     },
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/products/one-piece-card-game-the-azure-seas-seven-dp-09": {
       "available": false,
@@ -2541,6 +2549,36 @@
       "is_preorder": false,
       "state": "in_stock"
     },
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-boa-hancock-ryuda-artwork": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-boa-hancock-sunohara-artwork": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-monkey-d-luffy-ryuda-artwork": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-monkey-d-luffy-sunohara-artwork": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-shanks-ryuda-artwork": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-shanks-sunohara-artwork": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-tcg-booster-box-op-12": {
       "available": false,
       "is_preorder": false,
@@ -2602,9 +2640,9 @@
       "state": "unavailable"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-tcg-double-pack-dp-13": {
-      "available": false,
+      "available": true,
       "is_preorder": false,
-      "state": "unavailable"
+      "state": "in_stock"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-tcg-extra-booster-display-eb-03": {
       "available": false,
@@ -2777,19 +2815,19 @@
       "state": "unavailable"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/starter-deck-tba-st-33": {
-      "available": false,
+      "available": true,
       "is_preorder": false,
-      "state": "unavailable"
+      "state": "in_stock"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/starter-deck-tba-st-34": {
-      "available": false,
+      "available": true,
       "is_preorder": false,
-      "state": "unavailable"
+      "state": "in_stock"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/starter-deck-tba-st-35": {
-      "available": false,
+      "available": true,
       "is_preorder": false,
-      "state": "unavailable"
+      "state": "in_stock"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/starter-deck-tba-st-36": {
       "available": false,
@@ -10557,9 +10595,9 @@
       "state": "preorder_open"
     },
     "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/dd-decision-d20-mega-die-mdg/": {
-      "available": true,
-      "is_preorder": true,
-      "state": "preorder_open"
+      "available": false,
+      "is_preorder": false,
+      "state": "unavailable"
     },
     "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/dd-reference-cards-magic-items-common-and-uncommon/": {
       "available": true,
@@ -10822,6 +10860,16 @@
       "state": "preorder_open"
     },
     "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/yugioh-seto-kaiba-structure-deck/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/yugioh-structure-deck-hero-force-all-foil-edition/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/yugioh-structure-deck-hero-force/": {
       "available": true,
       "is_preorder": true,
       "state": "preorder_open"
