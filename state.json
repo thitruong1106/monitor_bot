@@ -1677,6 +1677,11 @@
       "https://www.kaika.com.au/BAP06732",
       "https://www.kaika.com.au/BAP06733",
       "https://www.kaika.com.au/BAP06740",
+      "https://www.kaika.com.au/BAP06789",
+      "https://www.kaika.com.au/BAP06794",
+      "https://www.kaika.com.au/BAP06796",
+      "https://www.kaika.com.au/BAP06797",
+      "https://www.kaika.com.au/BAP06798",
       "https://www.kaika.com.au/MGH02204",
       "https://www.kaika.com.au/MGH02221",
       "https://www.kaika.com.au/TMN01495",
@@ -1880,23 +1885,30 @@
       "https://www.treasurecollectables.com.au/products/one-piece-op16-booster-box-pre-order"
     ]
   },
-  "failures": {},
+  "failures": {
+    "https://njcollectables.com.au/trading-card-games/one-piece": {
+      "count": 1,
+      "last_error": "Adapter returned 0 products \u2014 possible parse failure.",
+      "last_seen": 1796199471.9406831,
+      "since": 1796199471.9406831
+    }
+  },
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796122304.3891938,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1796122312.2589605,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1796122299.7658932,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796199465.235233,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1796199474.1413553,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1796199461.097608,
     "https://njcollectables.com.au/trading-card-games/one-piece": 1796122310.6908755,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796122314.0885146,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796122309.308597,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796122314.168706,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796122307.7115362,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796122301.3452811,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796122326.3535004,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796199476.008716,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796199470.2256105,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796199476.1530206,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796199468.6313603,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796199462.68378,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796199488.3989599,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1796122302.787484,
-    "https://www.m-g.com.au/pre-orders/": 1796122309.9522443,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796122296.582962,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796122298.167966
+    "https://www.kaika.com.au/series/one-piece/": 1796199463.5942426,
+    "https://www.m-g.com.au/pre-orders/": 1796199470.8788996,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796199457.7911325,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796199459.369876
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -10165,6 +10177,31 @@
       "state": "preorder_open"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/BAP06740": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/BAP06789": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/BAP06794": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/BAP06796": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/BAP06797": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/BAP06798": {
       "available": true,
       "is_preorder": true,
       "state": "preorder_open"
