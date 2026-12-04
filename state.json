@@ -1696,6 +1696,7 @@
       "https://www.kaika.com.au/in-store-ichiban-kuji-one-piece-elbaph-arc-giant-b",
       "https://www.kaika.com.au/king-of-artist-kouzuki-oden-special-ver",
       "https://www.kaika.com.au/king-of-artist-yamato-special-ver",
+      "https://www.kaika.com.au/lookup-nico-robin",
       "https://www.kaika.com.au/lookup-trafalgar-law",
       "https://www.kaika.com.au/maximatic-plus-roronoa-zoro",
       "https://www.kaika.com.au/maximatic-plus-sanji",
@@ -1707,6 +1708,8 @@
       "https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-bepo",
       "https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-tony",
       "https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-tony~351733",
+      "https://www.kaika.com.au/portrait.of.pirates-limited-edition-nami-new-ver",
+      "https://www.kaika.com.au/portrait.of.pirates-sa-maximum-leader-of-red-hair",
       "https://www.kaika.com.au/pre-order-glitter-glamours-trafalgar-law-change-ve",
       "https://www.kaika.com.au/pre-order-glitter-glamours-uta-special-ver",
       "https://www.kaika.com.au/pre-order-grandista-roronoa-zoro-iii",
@@ -1734,6 +1737,7 @@
       "https://www.kaika.com.au/pre-order-wallstar-nami-elbaph-arc",
       "https://www.kaika.com.au/pre-order-wallstar-roronoa-zoro",
       "https://www.kaika.com.au/premium-monkey-d.-luffy-the-anime",
+      "https://www.kaika.com.au/s.h.figuarts-portgas.d.ace-marineford",
       "https://www.kaika.com.au/s.h.figuarts-sir-crocodile-summit-war-of-marinefor",
       "https://www.kaika.com.au/series/one-piece/?pr=0-100&rf=pr",
       "https://www.kaika.com.au/series/one-piece/?pr=100-200&rf=pr",
@@ -1890,30 +1894,23 @@
       "https://www.treasurecollectables.com.au/products/one-piece-op16-booster-box-pre-order"
     ]
   },
-  "failures": {
-    "https://njcollectables.com.au/trading-card-games/one-piece": {
-      "count": 2,
-      "last_error": "Fetch failed: HTTPSConnectionPool(host='njcollectables.com.au', port=443): Read timed out. (read timeout=20)",
-      "last_seen": 1796293155.8740354,
-      "since": 1796199471.9406831
-    }
-  },
+  "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796293077.4013577,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1796293157.4409661,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1796293073.3791628,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1796122310.6908755,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796293159.3568451,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796293082.3750615,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796293159.4605076,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796293080.7694175,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796293074.9651465,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796293171.7165623,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796368182.1011906,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1796368191.4278216,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1796368177.2285495,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1796368189.8282714,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796368193.224796,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796368187.0765195,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796368193.378575,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796368185.4150007,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796368178.8556104,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796368205.5891945,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1796293075.7723866,
-    "https://www.m-g.com.au/pre-orders/": 1796293087.406333,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796293070.0867157,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796293071.6743581
+    "https://www.kaika.com.au/series/one-piece/": 1796368180.4110384,
+    "https://www.m-g.com.au/pre-orders/": 1796368188.8208413,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796368173.9904914,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796368175.6080031
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -3062,14 +3059,14 @@
       "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order||https://www.gameology.com.au/products/one-piece-card-game-op-18-booster-box": {
-      "available": false,
-      "is_preorder": true,
-      "state": "unavailable"
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order||https://www.gameology.com.au/products/one-piece-card-game-op-18-the-dominance-of-god-booster-box-japanese": {
       "available": true,
-      "is_preorder": true,
-      "state": "preorder_open"
+      "is_preorder": false,
+      "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order||https://www.gameology.com.au/products/one-piece-card-game-op-19-booster-box": {
       "available": false,
@@ -3327,14 +3324,14 @@
       "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs||https://www.gameology.com.au/products/one-piece-card-game-op-18-booster-box": {
-      "available": false,
-      "is_preorder": true,
-      "state": "unavailable"
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs||https://www.gameology.com.au/products/one-piece-card-game-op-18-the-dominance-of-god-booster-box-japanese": {
       "available": true,
-      "is_preorder": true,
-      "state": "preorder_open"
+      "is_preorder": false,
+      "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs||https://www.gameology.com.au/products/one-piece-card-game-op-19-booster-box": {
       "available": false,
@@ -4117,9 +4114,9 @@
       "state": "unavailable"
     },
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games||https://www.goodgames.com.au/products/one-piece-card-game-starter-deck-tba-st-36": {
-      "available": true,
+      "available": false,
       "is_preorder": false,
-      "state": "in_stock"
+      "state": "unavailable"
     },
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games||https://www.goodgames.com.au/products/one-piece-card-game-the-three-brothers-ultra-deck": {
       "available": false,
@@ -10281,6 +10278,11 @@
       "is_preorder": false,
       "state": "in_stock"
     },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/lookup-nico-robin": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/lookup-trafalgar-law": {
       "available": true,
       "is_preorder": false,
@@ -10332,6 +10334,16 @@
       "state": "in_stock"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-tony~351733": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/portrait.of.pirates-limited-edition-nami-new-ver": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/portrait.of.pirates-sa-maximum-leader-of-red-hair": {
       "available": true,
       "is_preorder": false,
       "state": "in_stock"
@@ -10467,6 +10479,11 @@
       "state": "preorder_open"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/premium-monkey-d.-luffy-the-anime": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/s.h.figuarts-portgas.d.ace-marineford": {
       "available": true,
       "is_preorder": false,
       "state": "in_stock"
@@ -11087,9 +11104,9 @@
       "state": "unavailable"
     },
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case||https://www.tcgroupau.com.au/products/one-piece-card-game-op-17-the-worlds-strongest-warriors-booster-box-english": {
-      "available": false,
+      "available": true,
       "is_preorder": false,
-      "state": "unavailable"
+      "state": "in_stock"
     },
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case||https://www.tcgroupau.com.au/products/one-piece-card-game-op-18-the-dominance-of-god-booster-box-english": {
       "available": true,
