@@ -1896,21 +1896,21 @@
   },
   "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796886537.682598,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1796886551.3180513,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1796886532.2623403,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1796886549.7276561,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796886553.1466963,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796886542.6983216,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796886553.2824621,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796886541.0878944,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796886533.8461645,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796886565.6011915,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1796947168.1813924,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1796947182.947326,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1796947163.0143135,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1796947181.3618937,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1796947184.7937808,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1796947173.2459767,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1796947184.9077263,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1796947171.620516,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1796947164.6643035,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1796947197.1877804,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1796886536.0587106,
-    "https://www.m-g.com.au/pre-orders/": 1796886548.7924736,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796886528.8438451,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796886530.463732
+    "https://www.kaika.com.au/series/one-piece/": 1796947166.573972,
+    "https://www.m-g.com.au/pre-orders/": 1796947180.510733,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1796947159.8038044,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1796947161.40648
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -2569,9 +2569,9 @@
       "state": "in_stock"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-boa-hancock-sunohara-artwork": {
-      "available": true,
+      "available": false,
       "is_preorder": false,
-      "state": "in_stock"
+      "state": "unavailable"
     },
     "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock||https://rhysticnostalgiagaming.com.au/products/one-piece-mini-case-set-vol-3-monkey-d-luffy-ryuda-artwork": {
       "available": true,
@@ -11104,9 +11104,9 @@
       "state": "unavailable"
     },
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case||https://www.tcgroupau.com.au/products/one-piece-card-game-op-17-the-worlds-strongest-warriors-booster-box-english": {
-      "available": true,
+      "available": false,
       "is_preorder": false,
-      "state": "in_stock"
+      "state": "unavailable"
     },
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case||https://www.tcgroupau.com.au/products/one-piece-card-game-op-18-the-dominance-of-god-booster-box-english": {
       "available": true,
