@@ -1897,23 +1897,30 @@
       "https://www.treasurecollectables.com.au/products/one-piece-op16-booster-box-pre-order"
     ]
   },
-  "failures": {},
+  "failures": {
+    "https://www.kaika.com.au/series/one-piece/": {
+      "count": 1,
+      "last_error": "Fetch failed: All retries failed for https://www.kaika.com.au/series/one-piece/",
+      "last_seen": 1797155217.0297828,
+      "since": 1797155217.0297828
+    }
+  },
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797115497.9306254,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1797115510.4786553,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1797115493.2978086,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1797115508.6800992,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797115512.632321,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797115503.208146,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797115513.054281,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797115501.289518,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797115495.3758018,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797115525.626788,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797155218.8822465,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1797155230.643286,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1797155208.3560054,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1797155228.9727705,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797155232.4333389,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797155223.8682678,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797155232.5255938,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797155222.2721944,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797155209.9523673,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797155244.7842047,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
     "https://www.kaika.com.au/series/one-piece/": 1797115496.062993,
-    "https://www.m-g.com.au/pre-orders/": 1797115507.8497965,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797115489.5848696,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797115491.4713535
+    "https://www.m-g.com.au/pre-orders/": 1797155228.1256583,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797155205.0763268,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797155206.6632001
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
