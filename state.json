@@ -1722,6 +1722,8 @@
       "https://www.kaika.com.au/pre-order-hyokofig-monkey-d.-luffy",
       "https://www.kaika.com.au/pre-order-king-of-artist-trafalgar-law-ii-special",
       "https://www.kaika.com.au/pre-order-lookup-koby",
+      "https://www.kaika.com.au/pre-order-lookup-nefertari-vivi",
+      "https://www.kaika.com.au/pre-order-lookup-one-piece-monkey.-d.-luffy-re-rel",
       "https://www.kaika.com.au/pre-order-luffys-one-piece-card-game-don-card",
       "https://www.kaika.com.au/pre-order-maximatic-saint-gunko",
       "https://www.kaika.com.au/pre-order-mega-world-collectable-figure-special-sa",
@@ -1901,21 +1903,21 @@
   },
   "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797607457.5182593,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1797607466.014206,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1797607453.0349314,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1797607464.433757,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797607467.8844423,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797607462.444775,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797607467.9771585,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797607460.83643,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797607454.6284795,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797607480.240646,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797623532.5450366,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1797623541.993339,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1797623528.283955,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1797623540.3982468,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797623543.9008164,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797623537.5967083,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797623544.017145,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797623535.9495497,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797623530.2126777,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797623556.3200583,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1797607455.9228163,
-    "https://www.m-g.com.au/pre-orders/": 1797607463.599631,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797607449.8320465,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797607451.4126022
+    "https://www.kaika.com.au/series/one-piece/": 1797623530.8964484,
+    "https://www.m-g.com.au/pre-orders/": 1797623539.5311923,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797623524.9206967,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797623526.5144
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -10409,6 +10411,16 @@
       "state": "preorder_open"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/pre-order-lookup-koby": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/pre-order-lookup-nefertari-vivi": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/pre-order-lookup-one-piece-monkey.-d.-luffy-re-rel": {
       "available": true,
       "is_preorder": true,
       "state": "preorder_open"
