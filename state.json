@@ -1907,21 +1907,21 @@
   },
   "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797905373.9727263,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1797905385.86939,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1797905364.6867828,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1797905384.2313566,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797905388.01932,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797905379.0056307,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797905388.1940506,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797905377.3333127,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797905366.332838,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797905400.5118585,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797929148.3387885,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1797929156.296015,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1797929144.6730912,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1797929154.692109,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797929158.2179983,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797929153.3251133,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797929158.3641155,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797929151.689583,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797929146.2699397,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797929170.6892226,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1797905372.3293216,
-    "https://www.m-g.com.au/pre-orders/": 1797905383.4185154,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797905361.3913574,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797905363.0213263
+    "https://www.kaika.com.au/series/one-piece/": 1797929146.7349114,
+    "https://www.m-g.com.au/pre-orders/": 1797929153.8737748,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797929141.417398,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797929143.0324028
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -2045,9 +2045,9 @@
       "state": "unavailable"
     },
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/products/wa-gu-mi-one-piece-going-merry-puzzle": {
-      "available": true,
+      "available": false,
       "is_preorder": false,
-      "state": "in_stock"
+      "state": "unavailable"
     },
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/products/wa-gu-mi-one-piece-polar-tang-puzzle": {
       "available": true,
@@ -2055,9 +2055,9 @@
       "state": "in_stock"
     },
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/products/wa-gu-mi-one-piece-red-force-puzzle": {
-      "available": true,
+      "available": false,
       "is_preorder": false,
-      "state": "in_stock"
+      "state": "unavailable"
     },
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/products/wa-gu-mi-one-piece-saber-of-xebec-puzzle": {
       "available": true,
