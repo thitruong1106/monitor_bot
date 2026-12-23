@@ -1691,8 +1691,11 @@
       "https://www.kaika.com.au/MGH02265",
       "https://www.kaika.com.au/TMN01495",
       "https://www.kaika.com.au/TMN01503",
+      "https://www.kaika.com.au/battle-record-collection-roronoa-zoro-iii",
+      "https://www.kaika.com.au/battle-record-collection-sanji-iii",
       "https://www.kaika.com.au/cross-posing-enel",
       "https://www.kaika.com.au/cross-posing-monkey-d.-luffy",
+      "https://www.kaika.com.au/glitter-glamours-nami-elbaph-style",
       "https://www.kaika.com.au/glitter-glamours-nami-summer-style",
       "https://www.kaika.com.au/grandista-buggy",
       "https://www.kaika.com.au/grandista-marshall-d.-teach",
@@ -1700,6 +1703,7 @@
       "https://www.kaika.com.au/grandista-shanks-ii",
       "https://www.kaika.com.au/in-store-ichiban-kuji-one-piece-elbaph-arc-giant-b",
       "https://www.kaika.com.au/king-of-artist-kouzuki-oden-special-ver",
+      "https://www.kaika.com.au/king-of-artist-monkey-d.-luffy-elbaph",
       "https://www.kaika.com.au/king-of-artist-yamato-special-ver",
       "https://www.kaika.com.au/lookup-nico-robin",
       "https://www.kaika.com.au/lookup-trafalgar-law",
@@ -1711,6 +1715,7 @@
       "https://www.kaika.com.au/one-piece-plush-with-elastic-strap-chopper-pink-ha",
       "https://www.kaika.com.au/one-piece-world-collectable-figure-banquet-1",
       "https://www.kaika.com.au/one-piece-world-collectable-figure-banquet-2",
+      "https://www.kaika.com.au/one-piece-world-collectable-figure-banquet-3",
       "https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-bepo",
       "https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-tony",
       "https://www.kaika.com.au/paldolce-collection-chopper-bepo-pirate-ship-tony~351733",
@@ -1812,6 +1817,15 @@
       "https://www.m-g.com.au/product/magical-athlete-second-wind/",
       "https://www.m-g.com.au/product/march-of-the-ants-evolved-edition/",
       "https://www.m-g.com.au/product/morty-sorty-magic-shop/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-booster-box/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-booster-single/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-bundle/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-collector-booster-box/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-collector-booster-single/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-commander-deck-set-of-4/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-draft-night/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-premium-commander-deck-set-of-4/",
+      "https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-secret-lair-bundle/",
       "https://www.m-g.com.au/product/munchkin-second-edition/",
       "https://www.m-g.com.au/product/needoh-worlds-smallest/",
       "https://www.m-g.com.au/product/olaf-mix-up-love-letter/",
@@ -1907,21 +1921,21 @@
   },
   "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797974751.3527038,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1797974764.77355,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1797974747.0438936,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1797974763.1542304,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797974766.5953746,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797974756.380337,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797974766.7481763,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797974754.6991572,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797974748.6693828,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797974779.0063326,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1797989413.6118717,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1797989426.9714391,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1797989408.4691288,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1797989425.372544,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1797989428.9350376,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1797989418.621537,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1797989429.05972,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1797989417.00756,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1797989410.0757363,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1797989441.32406,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1797974749.5071518,
-    "https://www.m-g.com.au/pre-orders/": 1797974762.4882407,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797974743.8113458,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797974745.407208
+    "https://www.kaika.com.au/series/one-piece/": 1797989411.949202,
+    "https://www.m-g.com.au/pre-orders/": 1797989424.4401307,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1797989405.1145067,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1797989406.7129397
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -10264,12 +10278,27 @@
       "is_preorder": true,
       "state": "preorder_open"
     },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/battle-record-collection-roronoa-zoro-iii": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/battle-record-collection-sanji-iii": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/cross-posing-enel": {
       "available": true,
       "is_preorder": false,
       "state": "in_stock"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/cross-posing-monkey-d.-luffy": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/glitter-glamours-nami-elbaph-style": {
       "available": true,
       "is_preorder": false,
       "state": "in_stock"
@@ -10305,6 +10334,11 @@
       "state": "unavailable"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/king-of-artist-kouzuki-oden-special-ver": {
+      "available": true,
+      "is_preorder": false,
+      "state": "in_stock"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/king-of-artist-monkey-d.-luffy-elbaph": {
       "available": true,
       "is_preorder": false,
       "state": "in_stock"
@@ -10360,6 +10394,11 @@
       "state": "unavailable"
     },
     "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/one-piece-world-collectable-figure-banquet-2": {
+      "available": false,
+      "is_preorder": false,
+      "state": "unavailable"
+    },
+    "https://www.kaika.com.au/series/one-piece/||https://www.kaika.com.au/one-piece-world-collectable-figure-banquet-3": {
       "available": false,
       "is_preorder": false,
       "state": "unavailable"
@@ -10855,6 +10894,51 @@
       "state": "unavailable"
     },
     "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/morty-sorty-magic-shop/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-booster-box/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-booster-single/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-bundle/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-collector-booster-box/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-collector-booster-single/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-commander-deck-set-of-4/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-draft-night/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-premium-commander-deck-set-of-4/": {
+      "available": true,
+      "is_preorder": true,
+      "state": "preorder_open"
+    },
+    "https://www.m-g.com.au/pre-orders/||https://www.m-g.com.au/product/mtg-nauctis-the-sunken-realm-secret-lair-bundle/": {
       "available": true,
       "is_preorder": true,
       "state": "preorder_open"
