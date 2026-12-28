@@ -54,6 +54,7 @@
       "https://gamesportal.com.au/products/one-piece-card-game-eb-03-extra-booster",
       "https://gamesportal.com.au/products/one-piece-card-game-eb-03-extra-booster-box",
       "https://gamesportal.com.au/products/one-piece-card-game-eb-05-booster-box",
+      "https://gamesportal.com.au/products/one-piece-card-game-eb-06-booster-box",
       "https://gamesportal.com.au/products/one-piece-card-game-learn-together-deck-set-lt-01",
       "https://gamesportal.com.au/products/one-piece-card-game-legacy-of-the-master-op-12-booster",
       "https://gamesportal.com.au/products/one-piece-card-game-mini-case-set-vol-3-ts03",
@@ -1925,21 +1926,21 @@
   },
   "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1798427538.3390334,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1798427550.198169,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1798427533.300392,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1798427548.6037595,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1798427552.2540026,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1798427543.4249785,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1798427552.4125557,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1798427541.7771072,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1798427534.926337,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1798427564.9437149,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1798456585.2008233,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1798456596.7970896,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1798456581.2468743,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1798456595.211062,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1798456598.576804,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1798456590.2064168,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1798456598.7149403,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1798456588.5578635,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1798456582.8533392,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1798456610.9645944,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1798427536.6669538,
-    "https://www.m-g.com.au/pre-orders/": 1798427547.719854,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1798427529.905512,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1798427531.509203
+    "https://www.kaika.com.au/series/one-piece/": 1798456583.5649276,
+    "https://www.m-g.com.au/pre-orders/": 1798456594.4744499,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1798456578.0106494,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1798456579.6027203
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -2186,6 +2187,11 @@
       "available": true,
       "is_preorder": false,
       "state": "in_stock"
+    },
+    "https://gamesportal.com.au/collections/one-piece-card-game||https://gamesportal.com.au/products/one-piece-card-game-eb-06-booster-box": {
+      "available": false,
+      "is_preorder": true,
+      "state": "unavailable"
     },
     "https://gamesportal.com.au/collections/one-piece-card-game||https://gamesportal.com.au/products/one-piece-card-game-learn-together-deck-set-lt-01": {
       "available": false,
