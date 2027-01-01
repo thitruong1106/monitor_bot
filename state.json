@@ -220,6 +220,7 @@
       "https://www.gameology.com.au/products/one-piece-card-game-eb-05-booster-box",
       "https://www.gameology.com.au/products/one-piece-card-game-eb-05-heroines-edition-vol-2-booster-box-japanese",
       "https://www.gameology.com.au/products/one-piece-card-game-eb-06-booster-box",
+      "https://www.gameology.com.au/products/one-piece-card-game-eb-07-booster-box",
       "https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-02",
       "https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-03",
       "https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-03-japanese",
@@ -275,6 +276,7 @@
       "https://www.gameology.com.au/products/one-piece-card-game-eb-05-booster-box",
       "https://www.gameology.com.au/products/one-piece-card-game-eb-05-heroines-edition-vol-2-booster-box-japanese",
       "https://www.gameology.com.au/products/one-piece-card-game-eb-06-booster-box",
+      "https://www.gameology.com.au/products/one-piece-card-game-eb-07-booster-box",
       "https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-02",
       "https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-03",
       "https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-03-japanese",
@@ -1924,84 +1926,23 @@
       "https://www.treasurecollectables.com.au/products/one-piece-op16-booster-box-pre-order"
     ]
   },
-  "failures": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://collectiblemadness.com.au/collections/one-piece-card-game",
-      "last_seen": 1798825565.5508904,
-      "since": 1798796800.222216
-    },
-    "https://eetcg.com.au/collections/one-piece-card-game": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://eetcg.com.au/collections/one-piece-card-game",
-      "last_seen": 1798825615.976524,
-      "since": 1798796855.159741
-    },
-    "https://gamesportal.com.au/collections/one-piece-card-game": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://gamesportal.com.au/collections/one-piece-card-game",
-      "last_seen": 1798825520.2870073,
-      "since": 1798796755.9271052
-    },
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock",
-      "last_seen": 1798825638.0131803,
-      "since": 1798796876.7720668
-    },
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://www.gameology.com.au/collections/one-piece-booster-boxs",
-      "last_seen": 1798825590.3922048,
-      "since": 1798796825.3114974
-    },
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order",
-      "last_seen": 1798825645.123161,
-      "since": 1798796884.0112166
-    },
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon",
-      "last_seen": 1798825541.8553977,
-      "since": 1798796777.3385582
-    },
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games",
-      "last_seen": 1798825652.2336805,
-      "since": 1798796891.1727376
-    },
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case",
-      "last_seen": 1798825475.2266824,
-      "since": 1798796710.9393764
-    },
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": {
-      "count": 2,
-      "last_error": "HTTP error: 403 Client Error: Forbidden for url: https://www.treasurecollectables.com.au/collections/other-tcgs",
-      "last_seen": 1798825496.9773002,
-      "since": 1798796733.0952175
-    }
-  },
+  "failures": {},
   "last_checked": {
-    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1798769668.6572526,
-    "https://eetcg.com.au/collections/one-piece-card-game": 1798769681.1664102,
-    "https://gamesportal.com.au/collections/one-piece-card-game": 1798769664.6228886,
-    "https://njcollectables.com.au/trading-card-games/one-piece": 1798825594.1448212,
-    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1798769682.9719198,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1798769673.660591,
-    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1798769683.071172,
-    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1798825568.928461,
-    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1798769666.212237,
-    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1798769695.7278087,
+    "https://collectiblemadness.com.au/collections/one-piece-card-game": 1798844014.4379044,
+    "https://eetcg.com.au/collections/one-piece-card-game": 1798844022.616203,
+    "https://gamesportal.com.au/collections/one-piece-card-game": 1798844010.1886263,
+    "https://njcollectables.com.au/trading-card-games/one-piece": 1798844020.857458,
+    "https://rhysticnostalgiagaming.com.au/collections/one-piece-sealed-instock": 1798844024.721873,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs": 1798844019.6450415,
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order": 1798844025.0429287,
+    "https://www.gamersroom.com.au/shop/category/one-piece-tcg/11249": 1798844017.7953272,
+    "https://www.goodgames.com.au/collections/one-piece-card-game-coming-soon": 1798844012.0316007,
+    "https://www.goodgames.com.au/collections/one-piece-card-game?pf_pt_product_type=Trading+Card+Games": 1798844037.6717064,
     "https://www.goodgames.com.au/collections/one-piece-card-game?pf_st_availability=in-stock": 1794302337.9157517,
-    "https://www.kaika.com.au/series/one-piece/": 1798825543.6355066,
-    "https://www.m-g.com.au/pre-orders/": 1798825593.3033605,
-    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1798769661.3621294,
-    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1798769662.9417922
+    "https://www.kaika.com.au/series/one-piece/": 1798844012.582694,
+    "https://www.m-g.com.au/pre-orders/": 1798844020.1039507,
+    "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case": 1798844006.2998328,
+    "https://www.treasurecollectables.com.au/collections/other-tcgs": 1798844008.350668
   },
   "products": {
     "https://collectiblemadness.com.au/collections/one-piece-card-game||https://collectiblemadness.com.au/collections/one-piece-card-game/products/one-piece-card-game-adventure-of-kamis-island-dp-10": {
@@ -3049,6 +2990,11 @@
       "is_preorder": true,
       "state": "unavailable"
     },
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order||https://www.gameology.com.au/products/one-piece-card-game-eb-07-booster-box": {
+      "available": false,
+      "is_preorder": true,
+      "state": "unavailable"
+    },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs#/filter:ss_filter_availability:Show$2520Pre-Order||https://www.gameology.com.au/products/one-piece-card-game-extra-booster-box-eb-02": {
       "available": true,
       "is_preorder": false,
@@ -3310,6 +3256,11 @@
       "state": "in_stock"
     },
     "https://www.gameology.com.au/collections/one-piece-booster-boxs||https://www.gameology.com.au/products/one-piece-card-game-eb-06-booster-box": {
+      "available": false,
+      "is_preorder": true,
+      "state": "unavailable"
+    },
+    "https://www.gameology.com.au/collections/one-piece-booster-boxs||https://www.gameology.com.au/products/one-piece-card-game-eb-07-booster-box": {
       "available": false,
       "is_preorder": true,
       "state": "unavailable"
@@ -11275,9 +11226,9 @@
       "state": "unavailable"
     },
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case||https://www.tcgroupau.com.au/products/one-piece-card-game-eb-06-east-blue-booster-box-english": {
-      "available": true,
+      "available": false,
       "is_preorder": true,
-      "state": "preorder_open"
+      "state": "unavailable"
     },
     "https://www.tcgroupau.com.au/collections/english-one-piece?pf_pt_product_type=Booster+Box&pf_pt_product_type=Collection+Box&pf_pt_product_type=Collectible+Trading+Cards&pf_pt_product_type=Sealed+Case||https://www.tcgroupau.com.au/products/one-piece-card-game-emperors-in-the-new-world-double-pack-display-dp-06-english": {
       "available": false,
